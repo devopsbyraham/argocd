@@ -5,6 +5,7 @@ metadata:
     app: netflix
   name: netflix-deploy
 spec:
+  strategy: Recreate
   replicas: 4
   selector:
     matchLabels:
