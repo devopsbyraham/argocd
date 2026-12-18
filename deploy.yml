@@ -25,7 +25,7 @@ kind: Service
 metadata:
   name: service1
 spec:
-  type: LoadBalancer
+  type: NodePort
   selector:
     app: netflix
   ports:
